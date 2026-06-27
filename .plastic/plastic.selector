@@ -1,0 +1,3 @@
+repository "DMC made in china/DMC made in china@7972581110031@cloud"
+  path "/"
+    smartbranch "/main"
